@@ -1,0 +1,43 @@
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title></title>
+    </head>
+    <body>
+        <h1>Course Signup page</h1>
+        <p>Please Note: All text fields required</p>
+        <form action="thankyou.html" method="get">
+            <table>
+                <tr>
+                  <td><label for="fn">First Name:</label>
+                      <input id="fn" type="text" name="" placeholder="First Name" required></td>
+
+                   <td><label for="ln">Last Name</label>
+                      <input id="Ln" type="text" name="" placeholder="Last Name" required></td>
+               </tr> 
+                <tr>
+                    <td> <label for="mail">Email:</label>
+                       <input id="mail" type="mail" name="" placeholder="Email" required></td>
+            
+                    <td><label for="pswd">Password:</label>
+                       <input  type="password" name="" value="" required></td>
+                </tr>
+            </table>
+            <p>Are you over 18?</p>
+            <label for="Y">Yes</label>
+            <input id="Y" type="radio" name="over" value="Yes">
+
+            <label for="N">No</label>
+            <input id="N" type="radio" name="over" value="No">
+
+            <p>Select Paymeny mode?</p>
+            <select name="payment">
+                <option value="cc">Credit card</option>
+                <option value="pp">Paypal</option>
+            </select>
+
+            <p></p>
+            <input type="Submit" name="" value="Sign up!">
+        </form>      
+    </body>
+</html>
